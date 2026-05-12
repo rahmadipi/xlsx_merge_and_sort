@@ -1,0 +1,4 @@
+JML_HEADER=1
+NAMA_HASIL=file_gabungan
+ORDER1=5
+ORDER2=1
